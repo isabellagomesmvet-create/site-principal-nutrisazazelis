@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Isabella Zazelis · Nutrição veterinária, CVI e atendimento clínico</title>
+<meta name="description" content="Dra. Isabella Zazelis, médica-veterinária em Brasília-DF. Nutrição veterinária online em todo o Brasil, emissão de CVI e atendimento clínico a domicílio.">
+<link rel="canonical" href="https://nutrisazazelis.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Dra. Isabella Zazelis">
+<meta property="og:title" content="Dra. Isabella Zazelis · Nutrição veterinária, CVI e atendimento clínico">
+<meta property="og:description" content="Médica-veterinária em Brasília-DF. Nutrição veterinária online em todo o Brasil, CVI e atendimento clínico a domicílio.">
+<meta property="og:url" content="https://nutrisazazelis.com.br/">
+<meta property="og:image" content="https://nutrisazazelis.com.br/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3EDE1">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+:root{--cafe:#3B2820;--creme:#F3EDE1;--argila:#B08A5E;--branco:#FFFFFF;
+  /* tema padrão (início, nutrição e link da bio): creme dominante, café e argila */
+  --bg:#F3EDE1;--fg:#3B2820;--ln:#3B2820;--ac:#B08A5E;
+  --hd-bg:#F3EDE1;--hd-fg:#3B2820;--menu-bg:#3B2820;
+  --bt-bg:#3B2820;--bt-fg:#F3EDE1;--bt-hv:#4d372c;--cr-hv:#FFFFFF;
+  --dk-bg:#3B2820;--dk-fg:#F3EDE1;--dk-ln:rgba(243,237,225,.3);
+  --ph-bg:rgba(59,40,32,.06);--ph-bg-dk:rgba(243,237,225,.07);
+  --ft-bg:#3B2820;--ft-fg:#F3EDE1;
+  --ov:59,40,32;--hr-ph:#A8917C;
+
+  --font:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --hh:88px;--hh0:88px;--gut:clamp(20px,5.6vw,80px);--ease:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html.is-loading{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);transition:background .4s ease;font-family:var(--font);font-weight:400;font-size:16px;line-height:1.5;letter-spacing:0;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video,svg{display:block}
+h1,h2,h3,p,ol,ul{margin:0}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== entrada (loader) ===== */
+.pre{position:fixed;inset:0;z-index:300;background:var(--cafe);color:var(--creme);display:grid;place-items:center;transition:transform .95s var(--ease)}
+.pre-in{display:grid;justify-items:center;gap:30px}
+.pre svg{width:74px;height:auto;aspect-ratio:335/360;opacity:0;transform:translateY(10px) scale(.96);animation:pre-sym .9s var(--ease) .15s forwards}
+.pre-bar{width:148px;height:2px;background:rgba(243,237,225,.22);overflow:hidden;opacity:0;animation:pre-fade .5s ease .45s forwards}
+.pre-bar i{display:block;height:100%;background:var(--argila);transform:scaleX(0);transform-origin:left;animation:pre-fill 1.5s cubic-bezier(.45,.05,.25,1) .5s forwards}
+html.is-done .pre{transform:translateY(-100%)}
+@keyframes pre-sym{to{opacity:1;transform:none}}
+@keyframes pre-fade{to{opacity:1}}
+@keyframes pre-fill{to{transform:scaleX(1)}}
+
+/* ===== cabeçalho fixo ===== */
+.hd{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--hd-bg);color:var(--hd-fg);border-bottom:1px solid transparent;transition:border-color .3s,transform .9s var(--ease) .55s}
+.js .hd{transform:translateY(-100%)}
+html.is-done .hd{transform:none}
+.hd.scrolled{border-bottom-color:var(--ac)}
+.hd-in{height:var(--hh);padding-inline:var(--gut);display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .35s var(--ease)}
+.hd.scrolled{--hh:70px}
+.logo{display:block;flex:none}
+.logo .full{height:44px;width:auto;transition:height .35s var(--ease)}
+.hd.scrolled .logo .full{height:38px}
+.logo .sym{display:none;width:34px;height:auto;aspect-ratio:335/360;color:var(--hd-fg)}
+.logo .full-dk{display:none}
+.tabs{display:flex;align-items:center;gap:clamp(20px,2.6vw,40px);margin-left:auto}
+.tabs .tab{position:relative;font-size:15px;line-height:1;padding:10px 0;color:var(--hd-fg)}
+.tabs .tab::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.tabs .tab:hover::after{transform:scaleX(1)}
+.tabs .tab.on{font-weight:500}
+.tabs .tab.on::after{transform:scaleX(1);background:var(--hd-fg)}
+.tabs .tab-home,.tabs .menu-logo,.tabs .menu-wa{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:6px;font-family:var(--font);font-size:15px;font-weight:500;line-height:1;border:1.5px solid var(--fg);cursor:pointer;transition:background .25s,color .25s,transform .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-fill{background:var(--bt-bg);color:var(--bt-fg);border-color:var(--bt-bg)}
+.btn-fill:hover{background:var(--bt-hv);border-color:var(--bt-hv);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--fg)}
+.btn-line:hover{background:var(--fg);color:var(--bg);transform:translateY(-2px)}
+.btn-cream{background:var(--dk-fg);color:var(--dk-bg);border-color:var(--dk-fg)}
+.btn-cream:hover{background:var(--cr-hv);border-color:var(--cr-hv);transform:translateY(-2px)}
+.hd-cta{height:44px;padding:0 20px;flex:none}
+.hd-wa-ico{display:none}
+.burger{display:none;width:44px;height:44px;border:0;background:transparent;border-radius:6px;cursor:pointer;align-items:center;justify-content:center;color:var(--hd-fg)}
+.burger span{position:relative;display:block;width:22px;height:2px;background:currentColor;transition:background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor;transition:transform .3s var(--ease)}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.hd.open .burger span{background:transparent}
+.hd.open .burger span::before{transform:translateY(7px) rotate(45deg)}
+.hd.open .burger span::after{transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:1060px){
+  :root{--hh:64px;--hh0:64px}
+  .hd.scrolled{--hh:56px}
+  html{scroll-padding-top:64px}
+  .logo .full{display:none}
+  .logo .sym{display:block}
+  .hd.scrolled .logo .sym{width:30px}
+  .hd-cta{display:none}
+  .hd-wa-ico{display:inline-flex;width:44px;height:44px;margin-left:auto;align-items:center;justify-content:center;color:var(--hd-fg)}
+  .hd-wa-ico svg{width:24px;height:24px}
+  .burger{display:inline-flex}
+  .tabs{position:fixed;left:0;right:0;top:var(--hh);bottom:0;margin:0;flex-direction:column;align-items:stretch;gap:0;background:var(--menu-bg);color:var(--creme);padding:28px var(--gut) 32px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .25s,transform .3s,visibility 0s .3s}
+  .hd.open .tabs{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .4s var(--ease)}
+  .tabs .menu-logo{display:block;height:34px;width:auto;margin-bottom:18px}
+  .tabs .tab-home{display:block}
+  .tabs .tab{font-size:24px;padding:20px 0;color:var(--creme);border-bottom:1px solid rgba(243,237,225,.2)}
+  .tabs .tab::after{display:none}
+  .tabs .menu-wa{display:inline-flex;margin-top:28px;background:var(--creme);color:var(--cafe);border-color:var(--creme);width:100%;height:56px}
+  .tabs .tab:focus-visible,.tabs .menu-wa:focus-visible{outline-color:var(--creme)}
+}
+
+/* ===== rotas ===== */
+.view:not([hidden]){animation:vin .6s var(--ease) both}
+@keyframes vin{from{opacity:0}to{opacity:1}}
+html[data-page=bio] .hd,html[data-page=bio] .foot-wrap{display:none}
+
+/* ===== início ===== */
+.hero{position:relative;display:grid;grid-template-columns:46% 54%;min-height:100svh;padding-top:88px;overflow:hidden;background:var(--creme)}
+.hero-txt{position:relative;display:flex;flex-direction:column;min-width:0}
+.hero-copy{padding:clamp(32px,7vh,84px) clamp(24px,3.4vw,56px) 0 var(--gut)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px;font-size:14px;line-height:1}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--ac)}
+.mark-zone{position:relative;flex:1;min-height:110px;overflow:hidden;margin-top:24px}
+.hero-mark{position:absolute;left:-70px;top:12px;width:380px;height:auto;aspect-ratio:335/360;color:var(--argila);opacity:0;transition:opacity 1.4s ease 1s}
+html.is-done .hero-mark,html:not(.js) .hero-mark{opacity:1}
+.hero h1{font-size:clamp(34px,4.4vw,56px);font-weight:400;line-height:1.02;letter-spacing:-.0893em;max-width:11.5em;text-wrap:balance}
+/* máscara de entrada: o espaçamento negativo encurta a caixa da palavra e cortava a última letra; o respiro (padding) devolve o espaço sem mexer no layout (margem negativa igual) */
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .16em .12em .06em;margin:-.04em -.16em -.12em -.06em}
+.hero h1 .w>span{display:inline-block;transform:translateY(108%);transition:transform 1.1s var(--ease);transition-delay:calc(.75s + var(--i) * 70ms)}
+html.is-done .hero h1 .w>span,html:not(.js) .hero h1 .w>span{transform:none}
+.lead{margin-top:26px;max-width:25em;font-size:clamp(17px,1.35vw,19px);line-height:1.45;letter-spacing:0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.fu{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(1.05s + var(--i,0) * 110ms)}
+html.is-done .fu,html:not(.js) .fu{opacity:1;transform:none}
+.svcs{display:grid;gap:10px;margin-top:30px;max-width:30em}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;border:1.5px solid var(--cafe);border-radius:8px;background:var(--sv);color:var(--sf);transition:background .25s,color .25s,transform .25s var(--ease)}
+.svc strong{display:block;font-size:19px;font-weight:500;line-height:1.15}
+.svc span{display:block;margin-top:5px;font-size:14.5px;line-height:1.35}
+.svc svg{width:22px;height:22px;flex:none;transition:transform .3s var(--ease)}
+.svc:hover{background:var(--sh);color:var(--shf);transform:translateY(-2px)}
+.svc:hover svg{transform:translateX(4px)}
+.hero-media{position:relative;overflow:hidden;background:var(--cafe);min-height:420px}
+.hero-media picture,.hero-media video{position:absolute;inset:0;width:100%;height:100%}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:88% 50%}
+.hero-media video{object-fit:cover;object-position:88% 50%;opacity:0;transition:opacity .6s ease}
+.hero-media video.on{opacity:1}
+.hero-media .frame{position:absolute;inset:0;transform:scale(1.07);opacity:0;transition:opacity 1.2s ease .6s,transform 1.8s var(--ease) .6s}
+html.is-done .hero-media .frame,html:not(.js) .hero-media .frame{opacity:1;transform:none}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto auto;min-height:0;padding-top:64px}
+  .hero-media{order:-1;aspect-ratio:4/3;min-height:0}
+  .hero-media img,.hero-media video{object-position:62% 50%}
+  .hero-copy{padding:36px 20px 0}
+  .mark-zone{min-height:130px;margin-top:20px}
+  .hero h1{font-size:clamp(34px,9.6vw,44px)}
+  .lead{margin-top:22px;font-size:17px}
+  .svcs{max-width:none}
+  .hero-mark{left:auto;right:-60px;top:0;width:240px}
+}
+
+/* ===== base dos mini sites ===== */
+.sec{padding:clamp(72px,9vw,128px) var(--gut);position:relative;overflow:hidden}
+.dark{background:var(--dk-bg);color:var(--dk-fg)}
+.wrap{max-width:1240px;margin-inline:auto;position:relative}
+.sec-mark{display:flex;align-items:center;gap:16px;margin-bottom:clamp(32px,4.5vw,56px);font-size:14px;line-height:1}
+.sec-mark svg{width:24px;height:auto;aspect-ratio:335/360;flex:none}
+.sec-mark i{flex:1;height:1px;background:var(--ac)}
+/* títulos: -0.0893em = -5px a 56px. Sem máscaras de recorte, para nunca cortar letra */
+.sec h2,.sec h3,.mhero h1{font-weight:400;letter-spacing:-.0893em;text-wrap:balance}
+.sec h2{font-size:clamp(30px,3.7vw,48px);line-height:1.06;max-width:15em}
+.sec h3{font-size:clamp(22px,2vw,28px);line-height:1.12}
+.txt{margin-top:24px;font-size:clamp(17px,1.3vw,19px);line-height:1.6;max-width:34em}
+.dark :focus-visible{outline-color:var(--dk-fg)}
+.tag{display:inline-block;font-size:13.5px;line-height:1;padding:8px 12px;border:1px solid currentColor;border-radius:999px}
+html.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0) * 90ms)}
+html.js .rv.in{opacity:1;transform:none}
+
+/* espaço para imagem (placeholder) */
+.photo{position:relative;z-index:0}
+.ph-img{width:100%;height:100%;min-height:220px;display:grid;place-items:center;text-align:center;background:var(--ph-bg);border:1px dashed var(--ac);color:inherit;font-size:14.5px;line-height:1.4}
+.ph-img small{display:block;margin-top:4px;font-size:13px;opacity:.8}
+.dark .ph-img{background:var(--ph-bg-dk);color:inherit}
+
+/* abertura do mini site: foto em largura total. A transição de cor já vem pronta no arquivo da imagem, então o texto fica sobre área uniforme */
+.mhero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(100svh,860px);padding:calc(var(--hh0) + clamp(40px,7vh,88px)) var(--gut) clamp(56px,8vh,104px);color:var(--creme);background:var(--hr-bg);overflow:hidden}
+.mhero.tone-lt{color:var(--cafe)}
+.mh-bg{position:absolute;inset:0;z-index:-1;background:var(--hr-bg)}
+.mh-bg picture,.mh-bg img{display:block;width:100%;height:100%}
+.mh-bg img{object-fit:cover;object-position:100% 40%}
+.mhero-in{position:relative;width:100%;max-width:1240px;margin-inline:auto}
+.mh-txt{max-width:640px}
+.mhero h1{margin-top:26px;font-size:clamp(34px,4.4vw,56px);line-height:1.04;max-width:12em}
+.mhero .lead{max-width:27em}
+.mhero .tag{border-color:rgba(243,237,225,.8)}
+.mhero :focus-visible{outline-color:var(--creme)}
+.mhero .btn-fill{background:var(--creme);color:var(--cafe);border-color:var(--creme)}
+.mhero .btn-fill:hover{background:var(--branco);border-color:var(--branco)}
+.mhero .btn-line{color:var(--creme);border-color:var(--creme)}
+.mhero .btn-line:hover{background:var(--creme);color:var(--cafe)}
+.mhero.tone-lt .tag{border-color:rgba(59,40,32,.75)}
+.mhero.tone-lt :focus-visible{outline-color:var(--cafe)}
+.mhero.tone-lt .btn-fill{background:var(--cafe);color:var(--creme);border-color:var(--cafe)}
+.mhero.tone-lt .btn-fill:hover{background:#4d372c;border-color:#4d372c}
+.mhero.tone-lt .btn-line{color:var(--cafe);border-color:var(--cafe)}
+.mhero.tone-lt .btn-line:hover{background:var(--cafe);color:var(--creme)}
+@media (max-width:860px){
+  /* celular: a foto ocupa o alto (9:16) e o texto entra na área de cor lisa do fim da imagem */
+  .mhero{display:block;min-height:0;background:var(--hr-bgm);padding:calc(var(--hh0) + 100vw * 1.7778 * var(--tx)) var(--gut) 52px}
+  .mh-bg{inset:var(--hh0) 0 auto 0;height:calc(100vw * 1.7778);background:var(--hr-bgm)}
+  .mh-bg img{object-position:50% 0}
+  .mh-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(to bottom,transparent,var(--hr-bgm))}
+  .mhero h1{font-size:clamp(34px,9.6vw,44px);margin-top:20px}
+  .mhero .ctas{flex-direction:column}
+  .mhero .ctas .btn{width:100%;height:54px}
+}
+
+/* passos e cartões */
+.passos{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(24px,3vw,48px)}
+.recebe .passos{margin-top:clamp(32px,4vw,48px)}
+.passo{border-top:1px solid var(--ln);padding-top:18px}
+.passo b{display:block;font-weight:400;font-size:14px;line-height:1;margin-bottom:22px}
+.passo h3{font-size:clamp(21px,1.8vw,26px)}
+.passo p{margin-top:10px;font-size:16px;line-height:1.55;max-width:22em}
+.como .btn{margin-top:clamp(40px,5vw,64px)}
+@media (max-width:980px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.passos{grid-template-columns:1fr;gap:28px}.como .btn{width:100%}}
+
+/* seção escura com lista ao lado */
+.split{padding-bottom:calc(clamp(72px,9vw,128px) + 120px)}
+.split-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(40px,7vw,112px);align-items:start}
+.lst{list-style:none;padding:0}
+.lst li{display:flex;gap:20px;align-items:baseline;padding:22px 0;border-top:1px solid var(--dk-ln)}
+.lst li:last-child{border-bottom:1px solid var(--dk-ln)}
+.lst b{flex:none;width:28px;font-weight:400;font-size:14px}
+.lst strong{display:block;font-weight:400;font-size:clamp(18px,1.5vw,21px);line-height:1.35}
+.lst span{display:block;margin-top:6px;font-size:16px;line-height:1.5;opacity:.9}
+.mark-foot{position:absolute;left:0;right:0;bottom:0;height:150px;overflow:hidden;pointer-events:none}
+.mark-foot svg{position:absolute;width:360px;height:auto;aspect-ratio:335/360;color:var(--argila);left:-70px;top:10px}
+.mark-foot.right svg{left:auto;right:-70px}
+@media (max-width:860px){
+  .split-grid{grid-template-columns:1fr}
+  .split{padding-bottom:calc(clamp(72px,9vw,128px) + 90px)}
+  .mark-foot{height:110px}
+  .mark-foot svg{width:280px}
+}
+
+/* o que é o CVI */
+.oque-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(40px,6vw,96px);align-items:center}
+.oque-photo{aspect-ratio:4/3}
+.oque .txt+.txt{margin-top:16px}
+@media (max-width:860px){.oque-grid{grid-template-columns:1fr}.oque-photo{order:-1}}
+
+/* sobre a Dra. */
+.sobre-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1fr);gap:clamp(40px,7vw,104px);align-items:center}
+.sobre-photo{max-width:460px;aspect-ratio:2/3}
+.facts{display:flex;flex-wrap:wrap;margin:36px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.3}
+.facts li{padding:0 20px;border-left:1px solid var(--ac)}
+.facts li:first-child{padding-left:0;border-left:0}
+@media (max-width:860px){.sobre-grid{grid-template-columns:1fr;gap:40px}.sobre-photo{max-width:380px}}
+@media (max-width:520px){.facts{display:grid;gap:10px}.facts li{padding:0;border:0}}
+
+/* dúvidas */
+.duv-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.faq details{border-top:1px solid var(--ln)}
+.faq details:last-child{border-bottom:1px solid var(--ln)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;font-size:clamp(17px,1.4vw,20px);line-height:1.35;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:20px;height:20px;flex:none;transition:transform .35s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding:0 44px 24px 0;font-size:clamp(16px,1.2vw,18px);line-height:1.6;max-width:36em}
+@media (max-width:860px){.duv-grid{grid-template-columns:1fr}}
+
+/* chamada final */
+.cta{padding-bottom:clamp(56px,7vw,96px)}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(40px,6vw,96px);align-items:center}
+.cta-photo{aspect-ratio:4/3}
+.cta .btn{margin-top:36px}
+@media (max-width:860px){.ct-grid{grid-template-columns:1fr}.cta-photo{order:-1}.cta .btn{width:100%}}
+
+/* rodapé */
+.foot-wrap{padding-top:0;background:var(--ft-bg);color:var(--ft-fg)}
+.foot-wrap .foot{padding-top:clamp(40px,5vw,64px);border-top:1px solid rgba(243,237,225,.3);display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start;font-size:15px;line-height:1.6}
+.foot img{height:116px;width:auto}
+.foot strong{display:block;font-weight:500;font-size:16px;margin-bottom:6px}
+.foot nav{display:grid;gap:8px;justify-items:start}
+.foot nav a{padding:2px 0;border-bottom:1px solid transparent;transition:border-color .25s}
+.foot nav a:hover{border-bottom-color:var(--creme)}
+.copy{margin-top:clamp(32px,4vw,48px);font-size:13.5px}
+.foot-wrap{padding-bottom:clamp(36px,5vw,56px)}
+@media (max-width:860px){.foot-wrap .foot{grid-template-columns:1fr;gap:28px}.foot img{height:100px}}
+
+/* link da bio */
+.bio{min-height:100svh;background:var(--cafe);color:var(--creme);display:flex;justify-content:center;padding:clamp(40px,8vh,72px) 20px 40px}
+.bio-in{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.bio-logo{height:124px;width:auto}
+.bio-name{margin-top:26px;font-size:28px;font-weight:400;line-height:1.08;letter-spacing:-.0893em}
+.bio-id{margin-top:10px;font-size:15px;line-height:1.5}
+.bio-links{width:100%;display:grid;gap:12px;margin-top:30px}
+.bio-link{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;padding:18px 20px;border-radius:8px;background:var(--creme);color:var(--cafe);transition:background .25s,transform .25s var(--ease)}
+.bio-link:hover{background:var(--branco);transform:translateY(-2px)}
+.bio-link strong{display:block;font-size:19px;font-weight:500;line-height:1.15}
+.bio-link span{display:block;margin-top:6px;font-size:14.5px;line-height:1.35}
+.bio-link svg{width:22px;height:22px;flex:none}
+.bio :focus-visible{outline-color:var(--creme)}
+.bio-social{display:flex;gap:14px;margin-top:30px;justify-content:center}
+.bio-social a{width:48px;height:48px;border:1px solid rgba(243,237,225,.5);border-radius:50%;display:grid;place-items:center;transition:background .25s,color .25s}
+.bio-social a:hover{background:var(--creme);color:var(--cafe)}
+.bio-social svg{width:22px;height:22px}
+.bio-site{margin-top:28px;padding-bottom:3px;font-size:14.5px;border-bottom:1px solid var(--argila)}
+
+/* ===== modal: escolha do atendimento (usado só na página inicial) ===== */
+.wam{position:fixed;inset:0;z-index:400;display:grid;place-items:center;padding:20px;background:rgba(59,40,32,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.wam.open{opacity:1;visibility:visible;transition:opacity .3s}
+.wam-card{position:relative;width:100%;max-width:460px;background:var(--creme);color:var(--cafe);border-radius:10px;padding:32px 28px 28px;transform:translateY(16px);transition:transform .45s var(--ease)}
+.wam.open .wam-card{transform:none}
+.wam-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:transparent;border-radius:6px;cursor:pointer;color:var(--cafe);display:grid;place-items:center}
+.wam-x svg{width:20px;height:20px}
+.wam h2{font-size:28px;font-weight:400;line-height:1.08;letter-spacing:-.0893em;padding-right:40px}
+.wam-sub{margin-top:12px;font-size:16px;line-height:1.4;letter-spacing:0}
+.wam-opts{display:grid;gap:12px;margin-top:24px}
+.wam-opt{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border:1.5px solid var(--cafe);border-radius:8px;background:transparent;color:var(--cafe);transition:background .25s,color .25s,transform .25s var(--ease)}
+.wam-opt strong{display:block;font-size:20px;font-weight:500;line-height:1.1}
+.wam-opt span{display:block;margin-top:6px;font-size:14.5px;line-height:1.35}
+.wam-opt svg{width:22px;height:22px;flex:none}
+.wam-opt:hover{background:var(--cafe);color:var(--creme);transform:translateY(-2px)}
+@media (max-width:560px){.wam{align-items:end;padding:0}.wam-card{max-width:none;border-radius:14px 14px 0 0;padding:32px 20px 28px;transform:translateY(40px)}}
+
+/* ritmo entre seções claras seguidas */
+.recebe{padding-bottom:clamp(40px,5vw,72px)}
+.recebe+.como{padding-top:clamp(40px,5vw,72px)}
+.sobre{padding-bottom:clamp(40px,5vw,72px)}
+.sobre+.duv{padding-top:clamp(40px,5vw,72px)}
+.oque{padding-bottom:clamp(72px,9vw,128px)}
+.nb{white-space:nowrap}
+.nb{display:inline!important;margin:0!important}
+
+/* ===== paletas por aba (todas derivadas das cores da marca: café, creme e argila) ===== */
+/* CVI: café dominante. Páginas escuras, faixas invertidas em creme */
+html[data-page=cvi]{--bg:#3B2820;--fg:#F3EDE1;--ln:rgba(243,237,225,.5);--ac:#B08A5E;
+  --hd-bg:#3B2820;--hd-fg:#F3EDE1;--menu-bg:#2A1B15;
+  --bt-bg:#F3EDE1;--bt-fg:#3B2820;--bt-hv:#FFFFFF;--cr-hv:#5a4034;
+  --dk-bg:#F3EDE1;--dk-fg:#3B2820;--dk-ln:rgba(59,40,32,.32);
+  --ph-bg:rgba(243,237,225,.07);--ph-bg-dk:rgba(59,40,32,.06);
+  --ft-bg:#2A1B15;--ft-fg:#F3EDE1;--ov:42,27,21;--hr-ph:#7A6A5F}
+html[data-page=cvi] .hd .logo .full-lt{display:none}
+html[data-page=cvi] .hd .logo .full-dk{display:block}
+html[data-page=cvi] :focus-visible{outline-color:var(--creme)}
+html[data-page=cvi] .dark :focus-visible{outline-color:var(--cafe)}
+/* atendimento clínico: argila dominante, tom terroso e acolhedor */
+html[data-page=clinico]{--bg:#E2D2BA;--fg:#3B2820;--ln:#3B2820;--ac:#7D5E3A;
+  --hd-bg:#E2D2BA;--hd-fg:#3B2820;--menu-bg:#5E4533;
+  --bt-bg:#3B2820;--bt-fg:#F3EDE1;--bt-hv:#4d372c;--cr-hv:#FFFFFF;
+  --dk-bg:#5E4533;--dk-fg:#F3EDE1;--dk-ln:rgba(243,237,225,.32);
+  --ph-bg:rgba(59,40,32,.07);--ph-bg-dk:rgba(243,237,225,.08);
+  --ft-bg:#5E4533;--ft-fg:#F3EDE1;--ov:94,69,51;--hr-ph:#B08A5E}
+html[data-page=clinico] .mark-foot svg{color:#B08A5E}
+
+/* rodapé: cada linha só aparece onde faz sentido */
+.foot [data-only]{display:none}
+html[data-page=nutricao] .foot [data-only=nutricao],html[data-page=inicio] .foot [data-only=nutricao],html[data-page=bio] .foot [data-only=nutricao]{display:block}
+@media (max-width:1060px){html[data-page=cvi] .hd .logo .full-dk{display:none}}
+.dark .sec-mark i{background:var(--argila)}
+.mhero .tag{border-radius:18px;line-height:1.3;padding:8px 14px}
+.oque-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+
+/* fotos reais */
+.photo>img{display:block;width:100%;height:100%;object-fit:cover}
+.photo:not(.is-ph){overflow:hidden;border-radius:12px}
+
+</style>
+<noscript><style>.pre{display:none!important}.hd{transform:none!important}.view[hidden]{display:none!important}</style></noscript>
+</head>
+<body>
+<script>document.documentElement.classList.add("js","is-loading")</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sym" viewBox="132.5 120 335 360"><path d="M460.252 266.941C461.994 270.786 463.755 281.467 464.532 285.791C470.488 318.982 466.595 353.053 452.685 383.848C434.742 423.591 401.649 454.508 360.782 469.712C317.639 485.914 274.161 482.329 232.655 463.533C227.962 461.395 221.387 457.681 217.129 454.875C231.083 460.567 245.945 463.705 261.008 464.143C312.171 465.904 366.901 443.442 404.078 408.63C433.93 380.727 453.087 343.265 458.239 302.73C459.888 290.175 459.847 279.369 460.252 266.941ZM302.626 120.001C305.014 120.013 307.126 120.104 308.523 120.308C308.203 120.339 307.906 120.364 307.627 120.384C306.792 120.444 306.119 120.453 305.444 120.424C304.994 120.405 304.543 120.368 304.042 120.317L302.342 120.122V120.123L304.042 120.318C305.545 120.472 306.597 120.496 308.522 120.309C328.449 120.291 351.144 126.554 367.543 137.961L367.477 138.227C344.792 127.558 329.801 124.665 304.706 124.858C304.705 124.858 304.703 124.857 304.701 124.857C301.297 125.174 297.924 125.397 294.543 125.747C293.416 125.864 292.287 125.996 291.156 126.15C251.47 132.97 218.651 149.784 192.968 181.46C164.138 217.351 150.546 263.123 155.113 308.931C162.226 375.75 209.274 433.027 276.601 445.615C291.889 448.471 306.48 448.132 321.879 446.454C305.39 452.909 279.339 456.546 261.776 456.233C228.849 455.648 202.876 445.63 179.928 421.638C146.981 387.197 132.094 340.583 132.795 293.553C133.517 245.125 151.532 199.634 186.359 165.76C209.034 143.705 236.913 129.65 267.827 123.505C272.767 122.523 282.651 120.667 287.548 120.727C290.787 120.333 297.374 119.975 302.626 120.001ZM246.522 302.703C247.337 305.72 247.722 309.909 248.38 313.12C254.504 342.999 275.27 356.963 304.529 359.651C288.666 361.821 274.999 365.064 263.338 376.971C251.822 388.73 248.875 402.212 246.487 417.803C245.867 414.943 245.591 411.249 244.952 408.16C242.929 398.388 239.668 389.264 233.482 381.352C221.565 366.109 206.344 362.063 188.264 359.676C200.508 358.439 211.591 355.797 221.972 348.882C235.483 339.877 242.655 325.503 245.317 309.81C245.717 307.452 246.073 305.058 246.522 302.703ZM308.217 147.311C338.246 145.27 364.568 159.249 381.884 183.58C387.058 190.849 390.746 199.67 398.916 204.095C413.165 211.813 445.108 212.568 454.027 219.664C456.267 221.447 457.535 223.992 457.83 226.819C458.159 229.996 457.51 233.402 457.073 236.546C455.063 251.022 450.55 265.77 441.2 277.251C418.773 304.78 392.266 291.779 363.094 294.84C352.293 295.974 339.937 299.38 332.839 308.215C329.717 312.063 327.879 316.786 327.576 321.73C326.563 339.816 345.759 352.037 357.665 362.32C362.008 366.017 366.032 370.072 369.694 374.444C378.801 385.516 384.515 398.986 386.141 413.228C378.092 384.992 360.909 371.222 336.712 357.229C321.569 348.473 304.878 333.748 308.119 314.226C309.387 306.736 313.337 299.962 319.229 295.167C349.379 270.235 394.615 302.08 425.724 278.63C435.895 270.963 442.654 259.931 445.351 247.483C445.53 246.67 445.491 245.112 444.919 244.393C434.876 239.263 423.366 233.316 425.44 219.756C416.128 217.165 408.353 215.006 399.23 211.742C387.065 206.523 384.345 202.613 377.292 191.703C362.599 168.978 338.141 156.405 310.982 159.379C290.568 161.615 273.526 171.289 258.149 184.39C252.235 189.163 246.876 194.642 240.785 199.207C226.018 210.008 202.534 224.406 204.732 245.738C206.587 263.734 235.94 288.065 254.378 285.749C266.729 284.199 274.743 272.169 279.142 261.579C286.654 243.498 284.866 223.904 288.72 205.108C290.415 196.942 293.85 189.681 298.954 183.046C297.126 192.51 296.448 202.16 296.937 211.786C298.1 236.001 305.009 257.365 287.74 279.55C279.963 289.542 268.622 296.118 255.973 297.688C237.522 299.625 219.625 290.008 205.695 279.029C184.736 262.509 179.797 239.539 197.365 218.38C207.446 206.238 220.358 200.359 232.781 191.199C238.922 186.67 244.624 180.35 250.299 175.175C267.208 159.19 284.639 149.426 308.217 147.311ZM352.372 195.191C364.428 194.116 368.522 200.258 372.935 210.201C368.816 208.756 364.658 207.418 360.472 206.186C349.981 203.688 345.725 203.287 335.068 203.485C340.66 198.921 345.274 196.467 352.372 195.191ZM302.33 124.58H302.331L303.025 124.261L302.33 124.58Z" fill="currentColor"/></symbol>
+  <symbol id="ico-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.400 0 .5l-.3.500-.4.400c-.1.2-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l2 1c.3.100.5.200.5.300.1.200.1.800-.1 1.400Z" fill="currentColor"/></symbol>
+  <symbol id="ico-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="ico-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ico-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ico-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ico-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="pre" id="pre" role="status" aria-label="Carregando">
+  <div class="pre-in">
+    <svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg>
+    <div class="pre-bar"><i></i></div>
+  </div>
+</div>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#inicio" data-route="inicio" aria-label="Isabella Zazelis, nutrição veterinária. Voltar ao início">
+      <img class="full full-lt" src="assets/logo-header.svg" alt="Isabella Zazelis, nutrição veterinária">
+      <img class="full full-dk" src="assets/logo-header-creme.svg" alt="" aria-hidden="true">
+      <svg class="sym" viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Atendimentos">
+      <img class="menu-logo" src="assets/logo-menu.svg" alt="">
+      <a class="tab tab-home" href="#inicio" data-route="inicio">Início</a>
+      <a class="tab" href="#nutricao" data-route="nutricao">Nutrição veterinária</a>
+      <a class="tab" href="#cvi" data-route="cvi">CVI</a>
+      <a class="tab" href="#clinico" data-route="clinico">Atendimento clínico</a>
+      <a class="btn menu-wa" data-hd-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+    </nav>
+    <a class="btn btn-fill hd-cta" data-hd-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+    <a class="hd-wa-ico" data-hd-wa href="#" target="_blank" rel="noopener" aria-label="Marcar consulta"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="tabs"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<div class="view" data-view="inicio" hidden>
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-txt">
+    <div class="hero-copy">
+      <p class="eyebrow fu" style="--i:0">Serviços</p>
+      <h1 id="h1">Qual atendimento você procura?</h1>
+      <p class="lead fu" style="--i:1">A Dra. Isabella Zazelis, médica-veterinária em <span class="nb">Brasília-DF</span>, atende cães e gatos. Escolha uma opção para ver as informações de cada atendimento.</p>
+      <nav class="svcs fu" style="--i:2" aria-label="Atendimentos">
+        <a class="svc" style="--sv:#FFFFFF;--sf:#3B2820;--sh:#3B2820;--shf:#F3EDE1" href="#nutricao" data-route="nutricao"><div><strong>Nutrição veterinária</strong><span>Online, em todo o Brasil.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+        <a class="svc" style="--sv:#3B2820;--sf:#F3EDE1;--sh:#FFFFFF;--shf:#3B2820" href="#cvi" data-route="cvi"><div><strong>CVI</strong><span>Para viajar para outro país. Emissão em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+        <a class="svc" style="--sv:#E2D2BA;--sf:#3B2820;--sh:#5E4533;--shf:#F3EDE1" href="#clinico" data-route="clinico"><div><strong>Atendimento clínico geral</strong><span>A domicílio, em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+      </nav>
+    </div>
+    <div class="mark-zone" aria-hidden="true"><svg class="hero-mark" viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg></div>
+  </div>
+  <div class="hero-media">
+    <div class="frame">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width:860px)" srcset="assets/foto-mobile.jpg">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/foto-desktop.jpg">
+        <source media="(max-width:860px)" srcset="assets/poster-mobile.jpg">
+        <img src="assets/poster-desktop.jpg" alt="Mão com luva e gato ruivo se tocando na ponta dos dedos, em uma sala de atendimento veterinário">
+      </picture>
+      <video id="vid" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
+        <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width:860px)">
+        <source src="assets/hero-desktop.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="nutricao" hidden>
+<section class="mhero tone-lt" aria-labelledby="h1-nutricao" style="--hr-bg:#E7E1D1;--hr-bgm:#F0EBDF;--tx:.6">
+  <div class="mh-bg"><picture>
+    <source media="(max-width:860px)" srcset="assets/img/hero-nutricao-m.webp" width="1080" height="1920">
+    <img src="assets/img/hero-nutricao-d.webp" width="2400" height="1350" alt="Cão de pelo caramelo deitado na grama, roendo um osso" fetchpriority="high" decoding="async">
+  </picture></div>
+  <div class="mhero-in">
+    <div class="mh-txt">
+      <span class="tag rv">Nutrição veterinária · online, em todo o Brasil</span>
+      <h1 id="h1-nutricao" class="rv" style="--i:1">Plano alimentar individual para o seu cão ou gato.</h1>
+      <p class="lead rv" style="--i:2">Consulta online com a Dra. Isabella Zazelis: avaliação do paciente, plano alimentar feito para o seu animal e receita. Ela acompanha a adaptação junto com você.</p>
+      <div class="ctas rv" style="--i:3">
+        <a class="btn btn-fill" data-wa="nutricao" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+        <button type="button" class="btn btn-line" data-scroll="n-como">Ver como funciona<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-down"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section><section class="sec recebe" aria-labelledby="t-recebe">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>O que você recebe</span><i></i></div>
+    <h2 id="t-recebe" class="rv">Avaliação, plano e receita.</h2>
+    <ol class="passos c3"><li class="passo rv" style="--i:0"><b>01</b><h3>Avaliação do paciente</h3><p>A Dra. ouve o caso, a rotina e a alimentação atual do animal.</p></li><li class="passo rv" style="--i:1"><b>02</b><h3>Plano alimentar individual</h3><p>Feito para o seu animal e para o que é possível na sua casa.</p></li><li class="passo rv" style="--i:2"><b>03</b><h3>Receita</h3><p>Com as orientações para você seguir no dia a dia.</p></li></ol>
+  </div>
+</section>
+<section class="sec como" id="n-como" aria-labelledby="t-n-como">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Como funciona</span><i></i></div>
+    <h2 id="t-n-como" class="rv">Como funciona, etapa por etapa.</h2>
+    <p class="txt rv" style="--i:1">Seis etapas, do primeiro contato aos retornos. Em todas, você tira dúvidas pelo WhatsApp.</p>
+    <ol class="passos "><li class="passo rv" style="--i:0"><b>01</b><h3>Primeiro contato</h3><p>Você chama no WhatsApp e conta o que está acontecendo.</p></li><li class="passo rv" style="--i:1"><b>02</b><h3>Conversa inicial</h3><p>A Dra. ouve o caso e explica formato e próximos passos.</p></li><li class="passo rv" style="--i:2"><b>03</b><h3>Consulta</h3><p>Online, em todo o Brasil. A domicílio no DF, se preciso.</p></li><li class="passo rv" style="--i:0"><b>04</b><h3>Plano individual</h3><p>Plano alimentar feito para o seu animal, com receita.</p></li><li class="passo rv" style="--i:1"><b>05</b><h3>Adaptação guiada</h3><p>A Dra. orienta a transição e você conta como vai.</p></li><li class="passo rv" style="--i:2"><b>06</b><h3>Retornos e suporte</h3><p>Ajustes no plano e respostas para as suas dúvidas.</p></li></ol>
+    <a class="btn btn-fill rv" data-wa="nutricao" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+  </div>
+</section>
+<section class="sec dark split" id="n-acomp" aria-labelledby="t-n-acomp">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Acompanhamento</span><i></i></div>
+    <div class="split-grid">
+      <div>
+        <h2 id="t-n-acomp" class="rv">Acompanhamento do primeiro contato ao ajuste final.</h2>
+        <p class="txt rv" style="--i:1">Mudar a alimentação de um animal gera receio, e isso é comum. Por isso o plano não termina na consulta: a Dra. Isabella acompanha a adaptação, ajusta o que for preciso e responde às suas dúvidas durante todo o processo.</p>
+      </div>
+      <ol class="lst rv" style="--i:2"><li><b>01</b><div><strong>Escuta antes do plano</strong></div></li><li><b>02</b><div><strong>Plano feito para o animal</strong></div></li><li><b>03</b><div><strong>Retornos para ajustar</strong></div></li><li><b>04</b><div><strong>Canal aberto para dúvidas</strong></div></li></ol>
+    </div>
+  </div>
+  <div class="mark-foot right" aria-hidden="true"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg></div>
+</section><section class="sec sobre" aria-labelledby="t-sobre-nutricao">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Sobre a Dra.</span><i></i></div>
+    <div class="sobre-grid">
+      <div class="photo rv sobre-photo"><img src="assets/img/dra-isabella.webp" alt="Dra. Isabella Zazelis, médica-veterinária, sentada e sorrindo" loading="lazy" decoding="async" style="object-position:50% 18%"></div>
+      <div>
+        <h2 id="t-sobre-nutricao" class="rv">Dra. Isabella Zazelis.</h2>
+        <p class="txt rv" style="--i:1">Médica-veterinária com atuação em nutrição de cães e gatos, em <span class="nb">Brasília-DF</span>. O trabalho começa pela escuta: rotina do animal, dúvidas do tutor e o que é possível na casa. Depois vem o plano, feito para ser seguido no dia a dia.</p>
+        <ul class="facts rv" style="--i:2"><li>Médica-veterinária</li><li>CRMV-DF 6104</li><li><span class="nb">Brasília-DF</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section><section class="sec duv" aria-labelledby="t-duv-nutricao">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Dúvidas</span><i></i></div>
+    <div class="duv-grid">
+      <h2 id="t-duv-nutricao" class="rv">Dúvidas frequentes.</h2>
+      <div class="faq rv" style="--i:1"><details name="faq-nutricao"><summary>A consulta de nutrição é mesmo online?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Sim. A consulta é por vídeo: você mostra o animal, a rotina e a alimentação atual. A Dra. atende todo o Brasil. Em <span class="nb">Brasília-DF</span>, pode ser a domicílio, se houver necessidade.</p></details><details name="faq-nutricao"><summary>Tenho medo de mudar a alimentação. E se ele não aceitar?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>É uma preocupação comum. A transição é gradual e acompanhada em cada fase. Se algo não funcionar, o plano é ajustado.</p></details><details name="faq-nutricao"><summary>Há atendimento em casa?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Em <span class="nb">Brasília-DF</span>, sim, quando houver necessidade. Fora de Brasília, a nutrição é online.</p></details><details name="faq-nutricao"><summary>Quanto custa?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Os valores são passados no atendimento, pelo WhatsApp, conforme o caso do seu animal.</p></details><details name="faq-nutricao"><summary>Como agendo?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Pelo WhatsApp. Você chama, conta o que está acontecendo e a Dra. explica os próximos passos.</p></details></div>
+    </div>
+  </div>
+</section><section class="sec dark cta" aria-labelledby="t-cta-nutricao">
+  <div class="wrap ct-grid">
+    <div>
+      <h2 id="t-cta-nutricao" class="rv">Vamos conversar sobre a alimentação do seu animal?</h2>
+      <p class="txt rv" style="--i:1">Conte em poucas palavras o que está acontecendo com o animal. A Dra. responde com os próximos passos.</p>
+      <a class="btn btn-cream rv" data-wa="nutricao" href="#" target="_blank" rel="noopener" style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+    </div>
+    <div class="photo rv cta-photo" style="--i:1"><img src="assets/img/final-caneca.webp" alt="Mulher segurando uma caneca marrom com a marca Isabella Zazelis, nutrição veterinária" loading="lazy" decoding="async" style="object-position:52% 50%"></div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="cvi" hidden>
+<section class="mhero tone-dk" aria-labelledby="h1-cvi" style="--hr-bg:#301D15;--hr-bgm:#533D2B;--tx:.66">
+  <div class="mh-bg"><picture>
+    <source media="(max-width:860px)" srcset="assets/img/hero-cvi-m.webp" width="1080" height="1920">
+    <img src="assets/img/hero-cvi-d.webp" width="2400" height="1350" alt="Tutora sorrindo para uma selfie no aeroporto, com um cão cavalier no colo" fetchpriority="high" decoding="async">
+  </picture></div>
+  <div class="mhero-in">
+    <div class="mh-txt">
+      <span class="tag rv">CVI · Certificado Veterinário Internacional · <span class="nb">Brasília-DF</span></span>
+      <h1 id="h1-cvi" class="rv" style="--i:1">CVI para viajar com cão ou gato para outro país.</h1>
+      <p class="lead rv" style="--i:2">A Dra. Isabella Zazelis emite o Certificado Veterinário Internacional para tutores de <span class="nb">Brasília-DF</span> e acompanha você em cada etapa, para a documentação estar correta antes do embarque.</p>
+      <div class="ctas rv" style="--i:3">
+        <a class="btn btn-fill" data-wa="cvi" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+        <button type="button" class="btn btn-line" data-scroll="c-etapas">Ver como funciona<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-down"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section><section class="sec oque" aria-labelledby="t-oque">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>O que é o CVI</span><i></i></div>
+    <div class="oque-grid">
+      <div>
+        <h2 id="t-oque" class="rv">O documento que acompanha o animal na viagem.</h2>
+        <p class="txt rv" style="--i:1">O Certificado Veterinário Internacional é o documento sanitário que acompanha cães e gatos em viagens internacionais. Cada país de destino tem exigências próprias de vacinas, exames e prazos.</p>
+        <p class="txt rv" style="--i:2">Viajar com o animal gera preocupação com prazos e burocracia. Quanto antes você entra em contato, com o destino e a data da viagem, mais tempo há para organizar tudo.</p>
+      </div>
+      <div class="photo rv oque-photo" style="--i:1"><img src="assets/img/cvi-apoio.webp" alt="Cartão ilustrativo do processo do CVI: escolha do animal, etapa e documentação conferida antes do embarque" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+    </div>
+  </div>
+</section>
+<section class="sec dark split" id="c-etapas" aria-labelledby="t-c-etapas">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Etapas</span><i></i></div>
+    <div class="split-grid">
+      <div>
+        <h2 id="t-c-etapas" class="rv">Da conversa ao CVI, em quatro etapas.</h2>
+        <p class="txt rv" style="--i:1">A Dra. confere as exigências do país de destino e acompanha você até a emissão do certificado.</p>
+      </div>
+      <ol class="lst rv" style="--i:2"><li><b>01</b><div><strong>Destino e data da viagem</strong><span>Você conta para onde vai e quando.</span></div></li><li><b>02</b><div><strong>Exigências do país</strong><span>A Dra. confere o que o destino pede.</span></div></li><li><b>03</b><div><strong>Exame clínico</strong><span>Feito pela própria Dra., em <span class="nb">Brasília-DF</span>.</span></div></li><li><b>04</b><div><strong>Emissão do CVI</strong><span>A Dra. emite o certificado, com a documentação conferida antes do embarque.</span></div></li></ol>
+    </div>
+  </div>
+  <div class="mark-foot right" aria-hidden="true"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg></div>
+</section><section class="sec sobre" aria-labelledby="t-sobre-cvi">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Sobre a Dra.</span><i></i></div>
+    <div class="sobre-grid">
+      <div class="photo rv sobre-photo"><img src="assets/img/dra-isabella.webp" alt="Dra. Isabella Zazelis, médica-veterinária, sentada e sorrindo" loading="lazy" decoding="async" style="object-position:50% 18%"></div>
+      <div>
+        <h2 id="t-sobre-cvi" class="rv">Dra. Isabella Zazelis.</h2>
+        <p class="txt rv" style="--i:1">Médica-veterinária em <span class="nb">Brasília-DF</span>, com atuação em nutrição e atendimento clínico de cães e gatos. Na emissão do CVI, ela faz o exame clínico, confere as exigências do destino e acompanha o tutor em cada etapa.</p>
+        <ul class="facts rv" style="--i:2"><li>Médica-veterinária</li><li>CRMV-DF 6104</li><li><span class="nb">Brasília-DF</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section><section class="sec duv" aria-labelledby="t-duv-cvi">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Dúvidas</span><i></i></div>
+    <div class="duv-grid">
+      <h2 id="t-duv-cvi" class="rv">Dúvidas frequentes.</h2>
+      <div class="faq rv" style="--i:1"><details name="faq-cvi"><summary>Para quais países a Dra. emite o CVI?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Cada país tem exigências próprias. Informe o destino pelo WhatsApp e a Dra. confere o que ele pede e se consegue emitir o CVI para ele.</p></details><details name="faq-cvi"><summary>O CVI é só para quem mora em Brasília?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Sim. O exame clínico, a emissão do certificado e o acompanhamento são feitos pessoalmente pela Dra. Isabella, médica-veterinária habilitada pelo MAPA. Por isso, a emissão do CVI é para tutores de <span class="nb">Brasília-DF</span>.</p></details><details name="faq-cvi"><summary>Por onde começar?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Pelo destino e pela data da viagem. Com essas duas informações, a Dra. explica as etapas do seu caso.</p></details><details name="faq-cvi"><summary>Quanto custa e qual é o prazo?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Valores e prazos dependem do destino e da situação do animal. A Dra. passa todos os detalhes no atendimento, pelo WhatsApp.</p></details><details name="faq-cvi"><summary>Como agendo?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Pelo WhatsApp. Você chama, conta o que está acontecendo e a Dra. explica os próximos passos.</p></details></div>
+    </div>
+  </div>
+</section><section class="sec dark cta" aria-labelledby="t-cta-cvi">
+  <div class="wrap ct-grid">
+    <div>
+      <h2 id="t-cta-cvi" class="rv">Vamos organizar o CVI do seu animal?</h2>
+      <p class="txt rv" style="--i:1">Conte o destino e a data da viagem. A Dra. responde com os próximos passos.</p>
+      <a class="btn btn-cream rv" data-wa="cvi" href="#" target="_blank" rel="noopener" style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+    </div>
+    <div class="photo rv cta-photo" style="--i:1"><img src="assets/img/final-cvi-aeroporto.webp" alt="Cão golden retriever sentado ao lado de uma caixa de transporte, em um aeroporto" loading="lazy" decoding="async" style="object-position:52% 50%"></div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="clinico" hidden>
+<section class="mhero tone-dk" aria-labelledby="h1-clinico" style="--hr-bg:#46301E;--hr-bgm:#533D2B;--tx:.66">
+  <div class="mh-bg"><picture>
+    <source media="(max-width:860px)" srcset="assets/img/hero-clinico-m.webp" width="1080" height="1920">
+    <img src="assets/img/hero-clinico-d.webp" width="2400" height="1350" alt="Profissional de jaleco abraçando um cão preto sobre a mesa do consultório" fetchpriority="high" decoding="async">
+  </picture></div>
+  <div class="mhero-in">
+    <div class="mh-txt">
+      <span class="tag rv">Atendimento clínico geral · a domicílio, em <span class="nb">Brasília-DF</span></span>
+      <h1 id="h1-clinico" class="rv" style="--i:1">Consulta clínica na sua casa, em <span class="nb">Brasília-DF</span>.</h1>
+      <p class="lead rv" style="--i:2">A Dra. Isabella Zazelis atende o seu cão ou gato no ambiente que ele conhece, sem você precisar levar o animal até uma clínica.</p>
+      <div class="ctas rv" style="--i:3">
+        <a class="btn btn-fill" data-wa="clinico" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+        <button type="button" class="btn btn-line" data-scroll="k-como">Ver como funciona<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-down"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section><section class="sec recebe" aria-labelledby="t-k-recebe">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Como é o atendimento</span><i></i></div>
+    <h2 id="t-k-recebe" class="rv">Atendimento no ambiente do seu animal.</h2>
+    <ol class="passos c3"><li class="passo rv" style="--i:0"><b>01</b><h3>No ambiente que ele conhece</h3><p>A consulta acontece na sua casa, em <span class="nb">Brasília-DF</span>.</p></li><li class="passo rv" style="--i:1"><b>02</b><h3>Mais contexto para a avaliação</h3><p>A Dra. vê a rotina e o espaço onde o animal vive.</p></li><li class="passo rv" style="--i:2"><b>03</b><h3>Online, quando necessário</h3><p>Quando houver necessidade, a consulta pode ser online.</p></li></ol>
+  </div>
+</section>
+<section class="sec dark split" id="k-como" aria-labelledby="t-k-como">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Como funciona</span><i></i></div>
+    <div class="split-grid">
+      <div>
+        <h2 id="t-k-como" class="rv">Do primeiro contato à consulta em casa.</h2>
+        <p class="txt rv" style="--i:1">Você chama no WhatsApp e a Dra. explica cada passo antes de ir até você.</p>
+      </div>
+      <ol class="lst rv" style="--i:2"><li><b>01</b><div><strong>Primeiro contato</strong><span>Você chama no WhatsApp e conta o que está acontecendo.</span></div></li><li><b>02</b><div><strong>Conversa inicial</strong><span>A Dra. ouve o caso e explica como será o atendimento.</span></div></li><li><b>03</b><div><strong>Consulta em casa</strong><span>Em <span class="nb">Brasília-DF</span>, no ambiente que o animal conhece.</span></div></li><li><b>04</b><div><strong>Orientações</strong><span>A Dra. explica o que observou e quais são os próximos passos.</span></div></li><li><b>05</b><div><strong>Dúvidas e retornos</strong><span>Você segue com a Dra. pelo WhatsApp para tirar dúvidas.</span></div></li></ol>
+    </div>
+  </div>
+  <div class="mark-foot right" aria-hidden="true"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg></div>
+</section><section class="sec sobre" aria-labelledby="t-sobre-clinico">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Sobre a Dra.</span><i></i></div>
+    <div class="sobre-grid">
+      <div class="photo rv sobre-photo"><img src="assets/img/dra-isabella.webp" alt="Dra. Isabella Zazelis, médica-veterinária, sentada e sorrindo" loading="lazy" decoding="async" style="object-position:50% 18%"></div>
+      <div>
+        <h2 id="t-sobre-clinico" class="rv">Dra. Isabella Zazelis.</h2>
+        <p class="txt rv" style="--i:1">Médica-veterinária em <span class="nb">Brasília-DF</span>, com atuação em nutrição e atendimento clínico de cães e gatos. O atendimento começa pela escuta: rotina do animal, dúvidas do tutor e o ambiente em que ele vive.</p>
+        <ul class="facts rv" style="--i:2"><li>Médica-veterinária</li><li>CRMV-DF 6104</li><li><span class="nb">Brasília-DF</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section><section class="sec duv" aria-labelledby="t-duv-clinico">
+  <div class="wrap">
+    <div class="sec-mark rv"><svg viewBox="0 0 335 360" aria-hidden="true"><use href="#sym"/></svg><span>Dúvidas</span><i></i></div>
+    <div class="duv-grid">
+      <h2 id="t-duv-clinico" class="rv">Dúvidas frequentes.</h2>
+      <div class="faq rv" style="--i:1"><details name="faq-clinico"><summary>A consulta é na minha casa?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Sim. O atendimento clínico é a domicílio, em <span class="nb">Brasília-DF</span>.</p></details><details name="faq-clinico"><summary>A Dra. atende fora de Brasília?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>O atendimento clínico a domicílio é em <span class="nb">Brasília-DF</span>. Para quem mora em outra cidade, a Dra. atende nutrição veterinária online, em todo o Brasil.</p></details><details name="faq-clinico"><summary>A consulta pode ser online?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Quando houver necessidade, sim. A Dra. explica essa possibilidade na conversa inicial.</p></details><details name="faq-clinico"><summary>Quanto custa?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Os valores são passados no atendimento, pelo WhatsApp, conforme o caso do seu animal.</p></details><details name="faq-clinico"><summary>Como agendo?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-plus"/></svg></summary><p>Pelo WhatsApp. Você chama, conta o que está acontecendo e a Dra. explica os próximos passos.</p></details></div>
+    </div>
+  </div>
+</section><section class="sec dark cta" aria-labelledby="t-cta-clinico">
+  <div class="wrap ct-grid">
+    <div>
+      <h2 id="t-cta-clinico" class="rv">Vamos agendar a consulta do seu animal?</h2>
+      <p class="txt rv" style="--i:1">Conte em poucas palavras o que está acontecendo com o animal. A Dra. responde com os próximos passos.</p>
+      <a class="btn btn-cream rv" data-wa="clinico" href="#" target="_blank" rel="noopener" style="--i:2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>Marcar consulta</a>
+    </div>
+    <div class="photo rv cta-photo" style="--i:1"><img src="assets/img/final-caneca.webp" alt="Mulher segurando uma caneca marrom com a marca Isabella Zazelis, nutrição veterinária" loading="lazy" decoding="async" style="object-position:52% 50%"></div>
+  </div>
+</section>
+</div>
+<div class="view" data-view="bio" hidden>
+<section class="bio" aria-labelledby="bio-t">
+  <div class="bio-in">
+    <img class="bio-logo" src="assets/logo-vertical.svg" alt="Isabella Zazelis, nutrição veterinária">
+    <h1 id="bio-t" class="bio-name">Dra. Isabella Zazelis</h1>
+    <p class="bio-id">Médica-veterinária · CRMV-DF 6104<br><span class="nb">Brasília-DF</span></p>
+    <nav class="bio-links" aria-label="Atendimentos">
+      <a class="bio-link" href="#nutricao" data-route="nutricao"><div><strong>Nutrição veterinária</strong><span>Plano alimentar individual. Online, em todo o Brasil.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+      <a class="bio-link" href="#cvi" data-route="cvi"><div><strong>CVI</strong><span>Para viajar para outro país. Emissão em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+      <a class="bio-link" href="#clinico" data-route="clinico"><div><strong>Atendimento clínico geral</strong><span>Consulta a domicílio em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+    </nav>
+    <div class="bio-social" id="bio-social"></div>
+    <a class="bio-site" href="#inicio" data-route="inicio">Conhecer o site</a>
+  </div>
+</section>
+</div>
+</main>
+
+<footer class="sec dark foot-wrap" id="foot">
+  <div class="wrap foot">
+    <img src="assets/logo-vertical.svg" alt="Isabella Zazelis, nutrição veterinária" width="180" height="100">
+    <div><strong>Dra. Isabella Zazelis</strong><p>Médica-veterinária · CRMV-DF 6104</p><p data-only="nutricao">Nutrição online em todo o Brasil.</p><p>Atendimento a domicílio em <span class="nb">Brasília-DF</span>.</p></div>
+    <nav aria-label="Rodapé"><a href="#inicio" data-route="inicio">Início</a><a href="#nutricao" data-route="nutricao">Nutrição veterinária</a><a href="#cvi" data-route="cvi">CVI</a><a href="#clinico" data-route="clinico">Atendimento clínico</a></nav>
+  </div>
+  <div class="wrap"><p class="copy">© 2026 Dra. Isabella Zazelis</p></div>
+</footer>
+
+<div class="wam" id="wam" aria-hidden="true">
+  <div class="wam-card" role="dialog" aria-modal="true" aria-labelledby="wam-t">
+    <button class="wam-x" id="wam-x" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-x"/></svg></button>
+    <h2 id="wam-t">Qual atendimento você procura?</h2>
+    <p class="wam-sub">Escolha uma opção e você segue para o WhatsApp da Dra. Isabella.</p>
+    <div class="wam-opts">
+      <a class="wam-opt" data-kind="nutricao" href="#" target="_blank" rel="noopener"><div><strong>Nutrição veterinária</strong><span>Online, em todo o Brasil.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+      <a class="wam-opt" data-kind="cvi" href="#" target="_blank" rel="noopener"><div><strong>CVI</strong><span>Para viajar para outro país. Emissão em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+      <a class="wam-opt" data-kind="clinico" href="#" target="_blank" rel="noopener"><div><strong>Atendimento clínico geral</strong><span>A domicílio, em <span class="nb">Brasília-DF</span>.</span></div><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-arrow"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  /* WhatsApp: troque o número (com 55 e DDD, só dígitos) e as mensagens aqui */
+  var WA_NUMBER="5561983859636";
+  var WA_MSG={
+    nutricao:"Olá, Dra. Isabella! Gostaria de agendar um atendimento de nutrição veterinária.",
+    cvi:"Olá, Dra. Isabella! Gostaria de falar sobre a emissão do CVI para viajar com o meu animal.",
+    clinico:"Olá, Dra. Isabella! Gostaria de agendar um atendimento clínico a domicílio.",
+    geral:"Olá, Dra. Isabella! Gostaria de saber mais sobre os atendimentos."
+  };
+  /* redes sociais da página do link da bio: só aparecem as que têm endereço */
+  var SOCIAL=[
+    {id:"ico-wa",label:"WhatsApp",url:"wa"},
+    {id:"ico-ig",label:"Instagram",url:""}
+  ];
+  function waLink(k){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(WA_MSG[k])}
+
+  var ROUTES=["inicio","nutricao","cvi","clinico","bio"];
+  var SERV={nutricao:1,cvi:1,clinico:1};
+  var TITLES={
+    inicio:"Dra. Isabella Zazelis · Nutrição veterinária, CVI e atendimento clínico",
+    nutricao:"Nutrição veterinária para cães e gatos · Dra. Isabella Zazelis",
+    cvi:"CVI para viajar com cão ou gato · Dra. Isabella Zazelis",
+    clinico:"Atendimento clínico a domicílio em Brasília-DF · Dra. Isabella Zazelis",
+    bio:"Dra. Isabella Zazelis · Links"
+  };
+  var route=null;
+  var hd=document.getElementById("hd"),burger=document.getElementById("burger");
+  var vid=document.getElementById("vid");
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* links de WhatsApp das chamadas dentro de cada página (mensagem pronta, sem seletor) */
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href=waLink(a.dataset.wa)});
+  document.querySelectorAll(".wam-opt").forEach(function(a){a.href=waLink(a.dataset.kind)});
+
+  /* link da bio: redes */
+  var soc=document.getElementById("bio-social");
+  SOCIAL.forEach(function(s){
+    var u=s.url==="wa"?waLink("geral"):s.url;if(!u)return;
+    var a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.setAttribute("aria-label",s.label);
+    a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#'+s.id+'"/></svg>';soc.appendChild(a);
+  });
+
+  /* ----- modal (botão do cabeçalho na página inicial) ----- */
+  var wam=document.getElementById("wam"),lastFocus=null;
+  function openWam(from){
+    lastFocus=from||document.activeElement;
+    wam.classList.add("open");wam.setAttribute("aria-hidden","false");root.style.overflow="hidden";
+    setTimeout(function(){wam.querySelector(".wam-opt").focus()},60);
+  }
+  function closeWam(){
+    wam.classList.remove("open");wam.setAttribute("aria-hidden","true");
+    if(!hd.classList.contains("open")&&!root.classList.contains("is-loading"))root.style.overflow="";
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  document.getElementById("wam-x").addEventListener("click",closeWam);
+  wam.addEventListener("click",function(e){if(e.target===wam)closeWam()});
+  wam.querySelectorAll(".wam-opt").forEach(function(a){a.addEventListener("click",function(){setTimeout(closeWam,150)})});
+  document.addEventListener("keydown",function(e){
+    if(!wam.classList.contains("open"))return;
+    if(e.key==="Escape"){closeWam();return}
+    if(e.key==="Tab"){
+      var f=wam.querySelectorAll("button,a[href]"),first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+    }
+  });
+  /* "Marcar consulta" do cabeçalho: nos mini sites vai direto ao WhatsApp daquele serviço; na página inicial abre a escolha */
+  document.querySelectorAll("[data-hd-wa]").forEach(function(a){
+    a.addEventListener("click",function(e){
+      var inMenu=hd.classList.contains("open");
+      if(SERV[route]){if(inMenu)setMenu(false);return}
+      e.preventDefault();if(inMenu)setMenu(false);openWam(inMenu?burger:a);
+    });
+  });
+
+  /* ----- menu do celular ----- */
+  function onScroll(){hd.classList.toggle("scrolled",window.scrollY>8)}
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+  function setMenu(o){hd.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Fechar menu":"Abrir menu");root.style.overflow=o?"hidden":""}
+  burger.addEventListener("click",function(){setMenu(!hd.classList.contains("open"))});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+  window.matchMedia("(min-width:1061px)").addEventListener("change",function(){setMenu(false)});
+
+  /* ----- vídeo da página inicial ----- */
+  function syncVideo(){
+    if(reduce||!root.classList.contains("is-done"))return;
+    if(route==="inicio"){
+      var pr=vid.play();
+      vid.addEventListener("playing",function(){vid.classList.add("on")},{once:true});
+      if(pr&&pr.catch)pr.catch(function(){});
+    }else vid.pause();
+  }
+
+  /* ----- rotas (cada serviço é um mini site; o endereço usa só #nome) ----- */
+  function routeFromHash(){var h=(location.hash||"").replace("#","");return ROUTES.indexOf(h)>-1?h:"inicio"}
+  function show(r){
+    if(r===route)return;route=r;
+    document.querySelectorAll(".view").forEach(function(v){v.hidden=v.dataset.view!==r});
+    root.setAttribute("data-page",r);
+    document.querySelectorAll("#tabs .tab").forEach(function(a){a.classList.toggle("on",a.dataset.route===r&&r!=="inicio")});
+    document.querySelectorAll("[data-hd-wa]").forEach(function(a){a.href=SERV[r]?waLink(r):"#"});
+    try{document.title=TITLES[r]}catch(_){}
+    window.scrollTo({top:0,left:0,behavior:"instant"});
+    onScroll();syncVideo();
+  }
+  function go(r){try{if(location.hash!=="#"+r)location.hash=r}catch(_){}show(r)}
+  window.addEventListener("hashchange",function(){show(routeFromHash())});
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("[data-route]");
+    if(a){e.preventDefault();setMenu(false);go(a.dataset.route);return}
+    var s=e.target.closest("[data-scroll]");
+    if(s){var t=document.getElementById(s.dataset.scroll);if(t){e.preventDefault();t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}}
+  });
+  show(routeFromHash());
+
+  /* ----- revelação ao rolar (só opacidade e deslocamento, sem máscara de recorte) ----- */
+  var rvs=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window){
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+    rvs.forEach(function(el){ro.observe(el)});
+  }else{rvs.forEach(function(el){el.classList.add("in")})}
+
+  /* ----- título da página inicial: palavras com máscara para a entrada ----- */
+  var h=document.getElementById("h1"),txt=h.textContent.trim().split(/\s+/);
+  h.setAttribute("aria-label",h.textContent.trim());h.textContent="";
+  txt.forEach(function(w,i){
+    var m=document.createElement("span");m.className="w";m.setAttribute("aria-hidden","true");
+    var s=document.createElement("span");s.style.setProperty("--i",i);s.textContent=w;m.appendChild(s);
+    h.appendChild(m);if(i<txt.length-1)h.appendChild(document.createTextNode(" "));
+  });
+
+  /* ----- entrada (loader): no mínimo 2,1 s; espera a página (e o vídeo, na página inicial), no máximo 4,5 s. Link da bio não tem entrada. ----- */
+  var t0=performance.now(),loaded=document.readyState==="complete",vready=false,finished=false;
+  window.addEventListener("load",function(){loaded=true});
+  vid.addEventListener("canplay",function(){vready=true});
+  if(vid.readyState>=3)vready=true;
+  function finish(fast){
+    if(finished)return;finished=true;
+    root.classList.add("is-done");root.classList.remove("is-loading");
+    var p=document.getElementById("pre");
+    setTimeout(function(){p.style.display="none"},fast?0:1100);
+    if(fast)p.style.display="none";
+    setTimeout(syncVideo,fast?0:900);
+  }
+  if(route==="bio"){finish(true)}
+  else{
+    var iv=setInterval(function(){
+      var dt=performance.now()-t0;
+      if((dt>=2100&&loaded&&(vready||reduce||route!=="inicio"))||dt>=4500){clearInterval(iv);finish(false)}
+    },80);
+  }
+})();
+
+</script>
+</body>
+</html>
